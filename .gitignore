@@ -15,3 +15,5 @@ dist
 
 # weird mac folder
 .DS_Store
+config.bat
+node_modules
